@@ -1,0 +1,2 @@
+# super_trunfo.c
+DESAFIO SUPERTRUNFO INICIANTE EM C
